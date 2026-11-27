@@ -37,11 +37,39 @@ The security of RSA relies on the difficulty of factoring large numbers; thus, c
 
 ## Program:
 
+# RSA Encryption Algorithm
+
+# Step 1: Select two prime numbers
+p = 3
+q = 11
+
+# Step 2: Calculate n and phi
+n = p * q
+phi = (p - 1) * (q - 1)
+
+# Step 3: Choose public key
+e = 3
+
+# Step 4: Calculate private key
+d = pow(e, -1, phi)
+
+# Step 5: Get plaintext
+msg = 4
+
+# Encryption
+cipher = pow(msg, e, n)
+print("Encrypted message:", cipher)
+
+# Decryption
+decrypted = pow(cipher, d, n)
+print("Decrypted message:", decrypted)
+
 
 
 
 ## Output:
 
+<img width="456" height="66" alt="image" src="https://github.com/user-attachments/assets/ea28700d-45e7-45f6-a1eb-4e7f5bda504f" />
 
 
 ## Result:
